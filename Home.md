@@ -1,6 +1,6 @@
 # Selamat Datang di alumni-fkg-ui-wordpress-theme wiki!
 
-Almuni FKG UI Worpress theme merupakan theme yang digunakan pada website Hubungan Alumni Fakultas Kedokteran Gigi Universitas Indonesia untuk mengakomodasi kebutuhan akan komunikasi dengan para alumni FKG UI.
+Alumni FKG UI Wordpress theme merupakan theme yang digunakan pada website Hubungan Alumni Fakultas Kedokteran Gigi Universitas Indonesia untuk mengakomodasi kebutuhan akan komunikasi dengan para alumni FKG UI.
 
 ## Adapun features yang akan dicapai antara lain:
 
@@ -8,7 +8,7 @@ Almuni FKG UI Worpress theme merupakan theme yang digunakan pada website Hubunga
 * Update profile alumni - done
 * Info kegiatan untuk alumni - done
 * Info berita terbaru untuk alumni - done
-* Info karir untuk alaumni - done
+* Info karir untuk alumni - done
 * Dashboard untuk alumni - in progress
 * CPD - in progress
 * Marketplace - in progress
